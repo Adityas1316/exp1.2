@@ -1,0 +1,16 @@
+.toast {
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.toast-ok {
+  color: var(--ok);
+  background: var(--ok-light);
+}
+
+.toast-error {
+  color: var(--error);
+  background: var(--error-light);
+}
